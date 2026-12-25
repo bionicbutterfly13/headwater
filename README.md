@@ -8,11 +8,17 @@ Zero external dependencies. Optional `d4-eventbus` integration.
 
 ## Install
 
+Install from GitHub:
+
 ```bash
-pip install headwater
-# with event bus support:
-pip install "headwater[eventbus]"
+pip install "git+https://github.com/bionicbutterfly13/headwater"
 ```
+
+> **Do not run `pip install headwater`.** That name on PyPI belongs to an
+> unrelated project. This package is not published on PyPI.
+
+The optional `eventbus` extra needs `d4-eventbus`, which is not publicly
+available yet. Headwater works without it.
 
 ## Quickstart
 
